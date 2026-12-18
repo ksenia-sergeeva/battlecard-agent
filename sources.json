@@ -1,0 +1,26 @@
+{
+  "our_company": {
+    "name": "Deel",
+    "pages": {
+      "pricing": "https://www.deel.com/pricing/",
+      "compare": "https://www.deel.com/deel-vs-competitors/"
+    }
+  },
+  "competitors": {
+    "remote": {
+      "name": "Remote",
+      "pages": {
+        "pricing": "https://remote.com/pricing",
+        "eor": "https://remote.com/global-hr/employer-of-record",
+        "why": "https://remote.com/why-remote",
+        "vs_deel": "https://remote.com/why-remote/compare-remote/deel-vs-remote"
+      }
+    },
+    "oyster": {
+      "name": "Oyster",
+      "pages": {
+        "pricing": "https://www.oysterhr.com/pricing"
+      }
+    }
+  }
+}
